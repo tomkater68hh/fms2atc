@@ -14,7 +14,7 @@ No installation needed. Just extract the content of the zip file.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Usages
+Usage
 
 If fms2atc is started without any commandline parameters, it searches "c:\X-PLANE 11\Output\FMS plans" for existing FMS files. The first file found
 there is read an written to 124thATC. 
