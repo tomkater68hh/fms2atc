@@ -29,7 +29,7 @@ You can also set the cruising flight level, the airline name, the flightnumber a
 
 *fms2atc -a <airline name (default: DLH)>*
 
-*fms2atc -n <flightnumber (default: 600)>*
+*fms2atc -n <flightnumber (default: 666)>*
 
 *fms2atc -t <transition flightlevel (default: FL50)>*
 

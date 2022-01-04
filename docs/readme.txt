@@ -33,7 +33,7 @@ fms2atc -l <cruising flightlevel (default: FL300)>
 
 fms2atc -a <airline name (default: DLH)>
 
-fms2atc -n <flightnumber (default: 600)>
+fms2atc -n <flightnumber (default: 666)>
 
 fms2atc -t <transition flightlevel (default: FL50)>
 
