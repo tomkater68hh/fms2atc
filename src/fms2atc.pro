@@ -3,6 +3,8 @@ QT -= gui
 CONFIG += c++11 console
 CONFIG -= app_bundle
 
+RC_ICONS = fms2atc.ico
+
 SOURCES += \
         main.cpp \
         parsefms.cpp
